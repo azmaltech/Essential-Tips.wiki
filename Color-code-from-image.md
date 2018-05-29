@@ -2,4 +2,4 @@ open image as small size
 open terminal
 comment+ship+c
 
-select color by amouse
+select color by mouse
